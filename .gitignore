@@ -1,0 +1,15 @@
+# Obsidian — per-device state and cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache/
+.trash/
+
+# Sync conflict / temp files
+*.tmp
+*.sync-conflict-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
